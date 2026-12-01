@@ -257,8 +257,6 @@ h1 { font-size: clamp(2.4rem, 5.5vw, 3.8rem); line-height: 1.05; margin: 0 0 20p
 .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 32px; }
 .skill { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; position: relative; box-shadow: var(--shadow); }
 .skill h3 { margin: 0 0 14px; font-size: 1rem; }
-.note-body { padding: 16px 20px 6px; }
-.note-body p { margin: 0 0 14px; color: var(--text-2); }
 
 /* ---------- education ---------- */
 .edu { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }

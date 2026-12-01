@@ -32,9 +32,9 @@ unless Hugo decides otherwise.
 
 Sections in `index.html`, in order: hero, `#sistema` (stats + interactive layers + team + roadmap),
 `#video` (chapter player over `media/*.mp4`), `#metodo` (design → operation steps + remote I/O diagram),
-`#perfil`, `#proyectos` (other projects), `#experiencia`, `#habilidades` (includes the PLC vs. DCS note),
+`#perfil`, `#proyectos` (other projects), `#experiencia`, `#habilidades`,
 `#formacion`, `#contacto`. Each `<h2>` has a mono number (`01`–`09`), so renumber when adding or removing a section.
-The interactive demo was removed on purpose (2026-12-01): the real videos explain the system better.
+The interactive demo and the PLC vs. DCS tech note were removed on purpose (2026-12-01).
 
 The site is aimed at hiring teams for plant automation roles: the Mayalatex control system comes first.
 Keep it **general**: don't name a specific target employer, and don't use industry-specific wording
