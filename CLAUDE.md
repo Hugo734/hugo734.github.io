@@ -25,9 +25,9 @@ unless Hugo decides otherwise.
 | `index.html` | All content, every section, both languages |
 | `styles.css` | Design tokens in `:root`, then layout per section |
 | `main.js` | Language toggle, mobile menu, footer year, system-layer tabs, video chapter player, scroll progress, reveal-on-scroll, active nav link, count-up stats, card spotlight, hero trend canvas |
-| `media/` | Real MayaControl screen recordings (authorized by the company) used by `#video` |
+| `media/` | Real MayaControl screen recordings (authorized by the company) used by `#video`; `00-*` is the narrated tour with `.es.vtt`/`.en.vtt` subtitles |
 | `favicon.svg` | "HC" icon |
-| `cv/Hugo-Castillo-CV.pdf` | Downloadable CV (**not added yet**; the buttons link here) |
+| `cv/Hugo-Castillo-CV.pdf` | Downloadable CV (the buttons link here; replace the file to update it) |
 | `.nojekyll` | Stops GitHub Pages from running Jekyll. Don't delete it |
 
 Sections in `index.html`, in order: hero, `#sistema` (stats + interactive layers + team + roadmap),
@@ -82,9 +82,12 @@ marker `#arr`). They must stay **generic**: no real plant drawings, data or scre
 6. No confidential plant data beyond what's approved. The company approved publishing the MayaControl
    screen recordings in `media/`. Anything else (new screenshots, production figures, plant drawings)
    still needs approval. Equipment models are fine.
-9. MayaControl facts (from `Documents/MayaControl`, v2.3.5, 2026-12-01): reads **13 controllers** (2 TM221 +
+9. MayaControl facts (from `Documents/MayaControl`, v2.4.0, 2026-12-01): reads **13 controllers** (2 TM221 +
    11 LOGO!) over Modbus TCP and S7; covers 2 production machines (of the plant's 5) and 2 packers; logs every
-   second to daily CSV, Excel export, automatic daily email (live). No SQLite. Read-only by design.
+   second to daily CSV (plus a SQLite copy since v2.4.0; pages still read the CSVs), Excel export, daily report.
+   Read-only by design. MB10 dipping line (10 tanks, LOGO! 0BA8 over S7) is live since v2.4.0.
+   The narrated tour `media/00-mayacontrol-2-4.mp4` is built by `video/narracion.py` + `video/subtitulos.py`
+   (gitignored folder; voice es-GT-AndresNeural via edge-tts).
    The gas burner is **measurement only** today (valve operated by hand); the temperature PID is the next step.
    Latex line: tanks 1–3 controlled by the TM221 with NC (fail-safe) capacitives, 4–24 read from LOGO!s.
    Hugo leads 2 electricians and 1 draftsman and coordinates with IT. Re-read that folder before updating

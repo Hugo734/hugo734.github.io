@@ -70,10 +70,31 @@
     var video = tour.querySelector('video');
     var chapters = Array.prototype.slice.call(tour.querySelectorAll('[data-src]'));
     var rate = 1.5;
+    // Narrated chapters play with sound at 1x; subtitles follow the page language
+    var voice = false;
+    var speed = function () { return voice ? 1 : rate; };
+    var showSubs = function () {
+      Array.prototype.forEach.call(video.textTracks, function (t) {
+        t.mode = t.language === root.dataset.lang ? 'showing' : 'disabled';
+      });
+    };
+    document.addEventListener('langchange', showSubs);
     var playChapter = function (b, autoplay) {
       chapters.forEach(function (c) { c.classList.toggle('on', c === b); c.setAttribute('aria-current', c === b); });
+      voice = b.hasAttribute('data-voice');
+      video.muted = !voice;
+      Array.prototype.slice.call(video.querySelectorAll('track')).forEach(function (t) { t.remove(); });
+      var subs = b.getAttribute('data-subs');
+      if (subs) {
+        [['es', 'Español'], ['en', 'English']].forEach(function (l) {
+          var t = document.createElement('track');
+          t.kind = 'subtitles'; t.srclang = l[0]; t.label = l[1]; t.src = subs + '.' + l[0] + '.vtt';
+          video.appendChild(t);
+        });
+      }
       video.src = b.getAttribute('data-src');
-      video.playbackRate = rate;
+      showSubs();
+      video.playbackRate = speed();
       if (autoplay) { var p = video.play(); if (p && p.catch) p.catch(function () {}); }
     };
     tour.addEventListener('click', function (e) {
@@ -82,11 +103,12 @@
       var r = e.target.closest('[data-rate]');
       if (r) {
         rate = +r.getAttribute('data-rate');
+        voice = false;
         video.playbackRate = rate;
         Array.prototype.forEach.call(tour.querySelectorAll('[data-rate]'), function (x) { x.setAttribute('aria-pressed', x === r); });
       }
     });
-    video.addEventListener('loadedmetadata', function () { video.playbackRate = rate; });
+    video.addEventListener('loadedmetadata', function () { video.playbackRate = speed(); showSubs(); });
     video.addEventListener('ended', function () {
       var i = chapters.findIndex(function (c) { return c.classList.contains('on'); });
       if (i >= 0 && i < chapters.length - 1) playChapter(chapters[i + 1], true);

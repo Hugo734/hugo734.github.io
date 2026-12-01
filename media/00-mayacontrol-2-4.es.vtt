@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:06.547
+Esto es MayaControl, el sistema de supervisión que desarrollé para la planta de Productos Mayalatex.
+
+00:00:06.547 --> 00:00:14.040
+Se abre desde cualquier computadora de la red, con usuario y contraseña, y organiza la planta por áreas: producción y empaque.
+
+00:00:15.000 --> 00:00:18.062
+En empaque se ven las dos empacadoras lado a lado.
+
+00:00:18.062 --> 00:00:26.328
+Cada LOGO! cuenta las bolsas por ducto, y MayaControl registra cada caja que se cierra, cuánto tardó en llenarse y el ritmo de trabajo.
+
+00:00:29.500 --> 00:00:32.540
+En producción, cada máquina tiene sus procesos.
+
+00:00:32.540 --> 00:00:39.719
+Esta es la línea de inmersión de la máquina diez: diez tinas leídas de un LOGO! con el protocolo S7 de Siemens.
+
+00:00:39.719 --> 00:00:46.252
+Por cada tina se ve si pide látex, si la válvula está abierta, cuántas veces se llenó y cuánto tardó.
+
+00:00:52.000 --> 00:00:56.051
+Aquí están las turbinas de vulcanizado y los hornos de presecado.
+
+00:00:56.051 --> 00:01:01.721
+Los dibujos se mueven con las señales reales: el variador, la ignición y la válvula de gas.
+
+00:01:01.721 --> 00:01:09.760
+Arriba, el quemador: temperatura del horno, posición de la válvula y humedad del aire, leídos de un PLC Schneider por Modbus TCP.
+
+00:01:14.500 --> 00:01:18.530
+Todo se guarda cada segundo, aunque nadie tenga la página abierta.
+
+00:01:18.530 --> 00:01:26.164
+Con un clic se descarga el Excel del día: un resumen, lo que pasó, y la temperatura y la válvula del quemador con su gráfica.
+
+00:01:32.000 --> 00:01:37.856
+La barra de cómo ha trabajado muestra cuánto tiempo estuvo cada equipo trabajando, parado o en alarma.
+
+00:01:42.500 --> 00:01:49.715
+Si algo falla, la alarma aparece arriba en todas las pantallas, con la máquina, el punto exacto y qué revisar.
+
+00:01:49.715 --> 00:01:53.060
+Aquí, una tina que lleva más de un minuto llenando.
+
+00:01:55.000 --> 00:01:57.940
+La máquina veinticuatro tiene veinticuatro tinas.
+
+00:01:57.940 --> 00:02:07.120
+Las tres primeras ya las controla un PLC Schneider, con sensores capacitivos a prueba de fallas y un sensor ultrasónico que mide el nivel real del látex.
+
+00:02:07.120 --> 00:02:12.280
+Las demás se leen de dos LOGO!, y donde no hay lectura, el sistema lo dice claramente.
+
+00:02:23.500 --> 00:02:28.510
+Las turbinas de vulcanizado de esta máquina también tienen su vista y su Excel.
+
+00:02:28.510 --> 00:02:32.760
+MayaControl solo lee: el control y la seguridad siguen en cada PLC.
+
+00:02:32.760 --> 00:02:38.404
+Lo siguiente es medir más puntos de temperatura y llevar toda la planta a una sola vista.

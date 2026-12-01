@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:06.547
+This is MayaControl, the supervisory system I built for the Productos Mayalatex plant.
+
+00:00:06.547 --> 00:00:14.040
+It opens from any computer on the network, with a username and password, and organizes the plant by area: production and packaging.
+
+00:00:15.000 --> 00:00:18.062
+Packaging shows both packers side by side.
+
+00:00:18.062 --> 00:00:26.328
+Each LOGO! counts bags per chute, and MayaControl logs every box that closes, how long it took to fill and the work rate.
+
+00:00:29.500 --> 00:00:32.540
+In production, each machine has its own processes.
+
+00:00:32.540 --> 00:00:39.719
+This is the dipping line of machine ten: ten tanks read from a LOGO! over the Siemens S7 protocol.
+
+00:00:39.719 --> 00:00:46.252
+For each tank you see whether it calls for latex, whether the valve is open, how many times it filled and how long it took.
+
+00:00:52.000 --> 00:00:56.051
+Here are the curing turbines and the pre-drying ovens.
+
+00:00:56.051 --> 00:01:01.721
+The drawings move with the real signals: the drive, the ignition and the gas valve.
+
+00:01:01.721 --> 00:01:09.760
+At the top, the burner: oven temperature, valve position and air humidity, read from a Schneider PLC over Modbus TCP.
+
+00:01:14.500 --> 00:01:18.530
+Everything is saved every second, even if nobody has the page open.
+
+00:01:18.530 --> 00:01:26.164
+One click downloads the day's Excel: a summary, what happened, and the burner temperature and valve with a chart.
+
+00:01:32.000 --> 00:01:37.856
+The "how it has worked" bar shows how long each unit was running, stopped or in alarm.
+
+00:01:42.500 --> 00:01:49.715
+If something fails, the alarm shows at the top of every screen, with the machine, the exact point and what to check.
+
+00:01:49.715 --> 00:01:53.060
+Here, a tank that has been filling for more than a minute.
+
+00:01:55.000 --> 00:01:57.940
+Machine twenty-four has twenty-four tanks.
+
+00:01:57.940 --> 00:02:07.120
+The first three are already controlled by a Schneider PLC, with fail-safe capacitive sensors and an ultrasonic sensor that measures the real latex level.
+
+00:02:07.120 --> 00:02:12.280
+The rest are read from two LOGO!s, and where there is no reading, the system says so clearly.
+
+00:02:23.500 --> 00:02:28.510
+This machine's curing turbines also have their own view and Excel.
+
+00:02:28.510 --> 00:02:32.760
+MayaControl only reads: control and safety stay in each PLC.
+
+00:02:32.760 --> 00:02:38.404
+Next: more temperature points, and the whole plant in a single view.
