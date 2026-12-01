@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hugo Castillo · Ingeniero de Automatización</title>
+<meta name="description" content="Hugo Daniel Castillo Ovando: Ingeniero de Automatización industrial. PLC (Schneider, Siemens), SCADA/HMI multimarca, instrumentación de campo e integración de visión por computadora e IA.">
+<meta property="og:title" content="Hugo Castillo · Ingeniero de Automatización">
+<meta property="og:description" content="Automatización industrial con integración de IA: del piloto a la planta, rápido.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f1316">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script>
+  // Apply saved/requested language before first paint to avoid a flash.
+  (function () {
+    var q = new URLSearchParams(location.search).get('lang');
+    var l = q || localStorage.getItem('lang') || 'es';
+    if (l === 'en' || l === 'es') { document.documentElement.lang = l; document.documentElement.dataset.lang = l; }
+  })();
+</script>
+</head>
+<body>
+
+<header class="topbar">
+  <nav class="wrap nav">
+    <a class="brand" href="#top">HC<span class="brand-dot">·</span><span class="mono">automation</span></a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#perfil"><span data-l="es">Perfil</span><span data-l="en">About</span></a></li>
+      <li><a href="#proyectos"><span data-l="es">Proyectos</span><span data-l="en">Projects</span></a></li>
+      <li><a href="#arquitectura"><span data-l="es">Arquitectura</span><span data-l="en">Architecture</span></a></li>
+      <li><a href="#experiencia"><span data-l="es">Experiencia</span><span data-l="en">Experience</span></a></li>
+      <li><a href="#habilidades"><span data-l="es">Habilidades</span><span data-l="en">Skills</span></a></li>
+      <li><a href="#contacto"><span data-l="es">Contacto</span><span data-l="en">Contact</span></a></li>
+    </ul>
+    <button class="lang-btn mono" id="lang-btn" type="button" aria-label="Cambiar idioma / Switch language">
+      <span class="lang-opt" data-opt="es">ES</span><span class="lang-sep">/</span><span class="lang-opt" data-opt="en">EN</span>
+    </button>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow mono">
+          <span data-l="es">Ingeniero de Automatización · IA aplicada a planta</span>
+          <span data-l="en">Automation Engineer · AI applied to the plant floor</span>
+        </p>
+        <h1>Hugo Daniel<br>Castillo Ovando</h1>
+        <p class="tagline">
+          <span data-l="es">Automatización industrial con integración de IA: del piloto a la planta, rápido.</span>
+          <span data-l="en">Industrial automation × AI, from pilot to plant.</span>
+        </p>
+        <div class="cta">
+          <a class="btn btn-primary" href="cv/Hugo-Castillo-CV.pdf" download>
+            <span data-l="es">Descargar CV</span><span data-l="en">Download CV</span>
+          </a>
+          <a class="btn" href="#contacto"><span data-l="es">Contacto</span><span data-l="en">Contact</span></a>
+          <a class="btn" href="https://www.linkedin.com/in/hugo734" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <aside class="panel status-panel" aria-label="Resumen">
+        <div class="panel-head mono"><span class="led led-ok"></span>STATUS</div>
+        <dl class="kv">
+          <dt><span data-l="es">Rol actual</span><span data-l="en">Current role</span></dt>
+          <dd><span data-l="es">Ing. de Automatización · Productos Mayalatex</span><span data-l="en">Automation Engineer · Productos Mayalatex</span></dd>
+          <dt>PLC</dt><dd>Schneider TM221 · Siemens TIA Portal · LOGO!</dd>
+          <dt><span data-l="es">Supervisión</span><span data-l="en">Supervision</span></dt><dd><span data-l="es">SCADA/HMI multimarca propio</span><span data-l="en">In-house multi-vendor SCADA/HMI</span></dd>
+          <dt><span data-l="es">Campo</span><span data-l="en">Field</span></dt><dd>4–20 mA · 0–10 V · Pt100 · IO-Link</dd>
+          <dt><span data-l="es">IA</span><span data-l="en">AI</span></dt><dd><span data-l="es">Visión por computadora · fine-tuning</span><span data-l="en">Computer vision · fine-tuning</span></dd>
+          <dt><span data-l="es">Idiomas</span><span data-l="en">Languages</span></dt><dd><span data-l="es">Español nativo · Inglés B2 (TOEFL)</span><span data-l="en">Spanish (native) · English B2 (TOEFL)</span></dd>
+          <dt><span data-l="es">Ubicación</span><span data-l="en">Location</span></dt><dd><span data-l="es">Retalhuleu · disponible para Siquinalá, Escuintla</span><span data-l="en">Retalhuleu · available to relocate to Siquinalá, Escuintla</span></dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="perfil" class="section">
+    <div class="wrap two-col">
+      <div>
+        <h2 class="section-title"><span class="mono num">01</span><span data-l="es">Perfil</span><span data-l="en">About</span></h2>
+      </div>
+      <div class="prose">
+        <p data-l="es">Ingeniero de Automatización con experiencia en planta en integración de sistemas de control: PLC (Schneider, Siemens), instrumentación de campo y una plataforma de supervisión (SCADA/HMI) propia que integra equipos de distintas marcas. Llevo proyectos de la ingeniería a la operación con un enfoque de <strong>piloto primero y escalamiento después</strong>, e integro visión por computadora e IA para automatizar tareas de inspección y acelerar la puesta en marcha.</p>
+        <p data-l="en">Automation engineer with plant-floor experience integrating control systems: PLCs (Schneider, Siemens), field instrumentation, and an in-house supervisory platform (SCADA/HMI) that ties together equipment from different vendors. I take projects from engineering to operation with a <strong>pilot-first, then scale</strong> approach, and I integrate computer vision and AI to automate inspection tasks and speed up commissioning.</p>
+        <p data-l="es">Estancia de investigación de seis meses en Japón (CNRS–AIST) trabajando en inglés en un equipo multinacional.</p>
+        <p data-l="en">Six-month research stay in Japan (CNRS–AIST), working entirely in English on a multinational team.</p>
+        <ul class="facts">
+          <li><span class="led led-ok"></span><span data-l="es">Disponible para residir en Siquinalá, Escuintla.</span><span data-l="en">Available to relocate to Siquinalá, Escuintla.</span></li>
+          <li><span class="led led-ok"></span><span data-l="es">Flexibilidad de horario en etapas clave del proyecto y en zafra.</span><span data-l="en">Flexible hours during key project stages and harvest season (zafra).</span></li>
+          <li><span class="led led-ok"></span><span data-l="es">Licencia de conducir tipo C (Guatemala).</span><span data-l="en">Guatemalan driver's license, type C.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="proyectos" class="section">
+    <div class="wrap">
+      <h2 class="section-title"><span class="mono num">02</span><span data-l="es">Proyectos destacados</span><span data-l="en">Featured projects</span></h2>
+      <p class="section-lead">
+        <span data-l="es">Formato problema → solución → resultado. Cada tarjeta indica su etapa real.</span>
+        <span data-l="en">Problem → solution → result. Each card states its actual stage.</span>
+      </p>
+
+      <div class="cards">
+
+        <article class="card card-wide">
+          <div class="card-top">
+            <span class="tag tag-ok mono"><span data-l="es">En producción</span><span data-l="en">In production</span></span>
+            <span class="where mono">Mayalatex · 2026</span>
+          </div>
+          <h3>MayaControl <span class="sub"><span data-l="es">· plataforma de supervisión SCADA/HMI multimarca</span><span data-l="en">· multi-vendor SCADA/HMI supervision platform</span></span></h3>
+          <dl class="psr">
+            <dt><span data-l="es">Problema</span><span data-l="en">Problem</span></dt>
+            <dd><span data-l="es">Procesos controlados por PLC de distintas marcas, sin una vista común ni historial de datos para medir consumos.</span><span data-l="en">Processes controlled by PLCs from different vendors, with no shared view and no data history to measure consumption.</span></dd>
+            <dt><span data-l="es">Solución</span><span data-l="en">Solution</span></dt>
+            <dd><span data-l="es">Capa de supervisión propia que se comunica con PLC Schneider y Siemens, adquiere e historiza datos de proceso en SQL (SQLite local) y muestra valores en tiempo real y tendencias. Los PLC siguen ejecutando el control; MayaControl supervisa.</span><span data-l="en">An in-house supervisory layer that talks to Schneider and Siemens PLCs, acquires and historizes process data in SQL (local SQLite), and shows real-time values and trends. The PLCs keep running the control; MayaControl supervises.</span></dd>
+            <dt><span data-l="es">Resultado</span><span data-l="en">Result</span></dt>
+            <dd><span data-l="es">En producción en 5 máquinas; en expansión a empaque, pigmentación y el resto de la planta. Ajuste de valores desde la HMI: en desarrollo.</span><span data-l="en">In production on 5 machines; expanding to packaging, pigmentation and the rest of the plant. Setpoint adjustment from the HMI: in development.</span></dd>
+          </dl>
+          <ul class="chips"><li>SCADA/HMI</li><li>Schneider</li><li>Siemens</li><li>SQLite</li><li><span data-l="es">Tendencias</span><span data-l="en">Trends</span></li></ul>
+          <a class="more mono" href="#arquitectura"><span data-l="es">Ver arquitectura →</span><span data-l="en">See architecture →</span></a>
+        </article>
+
+        <article class="card card-wide">
+          <div class="card-top">
+            <span class="tag tag-pilot mono"><span data-l="es">Piloto · escalamiento en diseño</span><span data-l="en">Pilot · scale-up in design</span></span>
+            <span class="where mono">Mayalatex · 2026</span>
+          </div>
+          <h3><span data-l="es">Migración a PLC de una línea de inmersión de látex (24 tanques)</span><span data-l="en">PLC migration of a latex dipping line (24 tanks)</span></h3>
+          <dl class="psr">
+            <dt><span data-l="es">Problema</span><span data-l="en">Problem</span></dt>
+            <dd><span data-l="es">Lógica en 2 Siemens LOGO! y ~48 relés, difícil de diagnosticar; un incidente de desbordamiento de tanques en producción.</span><span data-l="en">Logic spread across 2 Siemens LOGO! units and ~48 relays, hard to diagnose; a tank-overflow incident in production.</span></dd>
+            <dt><span data-l="es">Solución</span><span data-l="en">Solution</span></dt>
+            <dd><span data-l="es">Migración a Schneider TM221ME16R. Piloto en un tanque: sensor ultrasónico SICK UM18 (0–10 V, compatible con IO-Link) con módulo TM3AI2H, sensores capacitivos Autonics CR18-8A, fotoeléctricos y electroválvulas mediante relés auxiliares, en condiciones de ~50 °C y amoníaco.</span><span data-l="en">Migration to a Schneider TM221ME16R. Single-tank pilot: SICK UM18 ultrasonic sensor (0–10 V, IO-Link capable) with a TM3AI2H module, Autonics CR18-8A capacitive sensors, photoelectric sensors and solenoid valves through auxiliary relays, at ~50 °C ambient with ammonia present.</span></dd>
+            <dt><span data-l="es">Resultado</span><span data-l="en">Result</span></dt>
+            <dd><span data-l="es">Piloto en un tanque. Escalamiento a 24 tanques en diseño: arquitectura de E/S remota centralizada, evaluando IO-Link vs. 4–20 mA para reducir costo de módulos y simplificar la recolección de datos.</span><span data-l="en">Single-tank pilot. Scale-up to 24 tanks at design stage: centralized remote I/O architecture, evaluating IO-Link vs. 4–20 mA to cut module cost and simplify data collection.</span></dd>
+          </dl>
+          <ul class="chips"><li>TM221</li><li>LOGO!</li><li><span data-l="es">Ultrasónico</span><span data-l="en">Ultrasonic</span></li><li><span data-l="es">Capacitivo</span><span data-l="en">Capacitive</span></li><li>IO-Link</li><li><span data-l="es">E/S remota</span><span data-l="en">Remote I/O</span></li></ul>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag mono"><span data-l="es">Control de proceso</span><span data-l="en">Process control</span></span>
+            <span class="where mono">Mayalatex</span>
+          </div>
+          <h3><span data-l="es">Lazo de temperatura de horno industrial</span><span data-l="en">Industrial oven temperature loop</span></h3>
+          <p class="flow mono">Pt100 → PLC → 4–20 mA → <span data-l="es">válvula + actuador eléctrico</span><span data-l="en">valve + electric actuator</span></p>
+          <p><span data-l="es">Lazo con actuador eléctrico Assured Automation S4. Evaluando reemplazar termómetros analógicos por medición digital.</span><span data-l="en">Loop with an Assured Automation S4 electric actuator. Evaluating replacing analog thermometers with digital measurement.</span></p>
+          <ul class="chips"><li>Pt100</li><li>4–20 mA</li><li><span data-l="es">Actuador eléctrico</span><span data-l="en">Electric actuator</span></li></ul>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag tag-prop mono"><span data-l="es">Propuesta</span><span data-l="en">Proposal</span></span>
+            <span class="where mono">Mayalatex</span>
+          </div>
+          <h3><span data-l="es">Celda de inspección por visión</span><span data-l="en">Vision inspection cell</span></h3>
+          <p><span data-l="es">Visión por computadora + brazo robótico para detectar globos defectuosos (rotos, manchados, color incorrecto) en la línea de empaque y reemplazar la inspección manual.</span><span data-l="en">Computer vision + robotic arm to detect defective balloons (torn, stained, wrong color) on the packaging line, replacing manual inspection.</span></p>
+          <ul class="chips"><li><span data-l="es">Visión</span><span data-l="en">Vision</span></li><li><span data-l="es">IA</span><span data-l="en">AI</span></li><li><span data-l="es">Robótica</span><span data-l="en">Robotics</span></li></ul>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag tag-res mono"><span data-l="es">Investigación</span><span data-l="en">Research</span></span>
+            <span class="where mono">JRL CNRS–AIST · 2025–26</span>
+          </div>
+          <h3><span data-l="es">Aprendizaje por imitación en un humanoide</span><span data-l="en">Imitation learning on a humanoid</span></h3>
+          <p><span data-l="es">Adapté un sistema de aprendizaje por imitación (DexWild, CMU, RSS 2025) al humanoide RHPS1: grabé demostraciones e hice fine-tuning de un modelo preentrenado de Hugging Face. Validado en simulación (MuJoCo) antes de pruebas físicas. Integré un guante VR Manus con ROS2 y <code>mc_rtc</code> para teleoperación.</span><span data-l="en">Adapted an imitation-learning system (DexWild, CMU, RSS 2025) to the RHPS1 humanoid: recorded demonstrations and fine-tuned a pretrained Hugging Face model. Validated in simulation (MuJoCo) before physical tests. Integrated a Manus VR glove with ROS2 and <code>mc_rtc</code> for teleoperation.</span></p>
+          <ul class="chips"><li>C++</li><li>Python</li><li>ROS2</li><li>MuJoCo</li><li>Hugging Face</li></ul>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag tag-acad mono"><span data-l="es">Académico</span><span data-l="en">Academic</span></span>
+            <span class="where mono">Tec de Monterrey · 2026</span>
+          </div>
+          <h3><span data-l="es">Montacargas autónomo: reto pick-and-place</span><span data-l="en">Autonomous forklift: pick-and-place challenge</span></h3>
+          <p><span data-l="es">Lideré la parte electromecánica: lazos PWM en FPGA, finales de carrera y encoders en lazo cerrado, puesta en marcha del arnés de sensores/actuadores. Diagnóstico de fallas de integración con osciloscopio y analizador lógico.</span><span data-l="en">Led the electromechanical side: PWM loops on FPGA, limit switches and encoders in closed loop, commissioning of the sensor/actuator harness. Diagnosed signal-level integration faults with an oscilloscope and logic analyzer.</span></p>
+          <ul class="chips"><li>FPGA</li><li>Jetson Nano</li><li>LIDAR</li><li>ROS2</li></ul>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag tag-acad mono"><span data-l="es">Académico · John Deere</span><span data-l="en">Academic · John Deere</span></span>
+            <span class="where mono">2024</span>
+          </div>
+          <h3><span data-l="es">Tractor autónomo a escala</span><span data-l="en">Autonomous scale tractor</span></h3>
+          <p><span data-l="es">Arquitectura de tiempo real en FreeRTOS sobre STM32H755 (doble núcleo M4/M7): CAN, SPI, UART, IMU y encoders (sensores a 100 Hz, navegación a 50 Hz). Validado en campo con navegación autónoma por waypoints.</span><span data-l="en">Real-time FreeRTOS architecture on an STM32H755 (dual-core M4/M7): CAN, SPI, UART, IMU and encoders (sensors at 100 Hz, navigation at 50 Hz). Field-validated with autonomous waypoint navigation.</span></p>
+          <ul class="chips"><li>FreeRTOS</li><li>STM32</li><li>CAN</li></ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ARCHITECTURE -->
+  <section id="arquitectura" class="section">
+    <div class="wrap">
+      <h2 class="section-title"><span class="mono num">03</span><span data-l="es">Arquitectura</span><span data-l="en">Architecture</span></h2>
+      <p class="section-lead">
+        <span data-l="es">Diagramas genéricos e ilustrativos. No contienen datos ni planos internos de planta.</span>
+        <span data-l="en">Generic, illustrative diagrams. No internal plant data or drawings.</span>
+      </p>
+
+      <figure class="panel diagram">
+        <figcaption class="panel-head mono"><span class="led led-ok"></span><span data-l="es">MAYACONTROL · SUPERVISIÓN SOBRE PLC MULTIMARCA</span><span data-l="en">MAYACONTROL · SUPERVISION OVER MULTI-VENDOR PLCS</span></figcaption>
+        <div class="diagram-scroll">
+          <svg viewBox="0 0 800 300" role="img" aria-labelledby="d1t">
+            <title id="d1t">Campo → PLC Schneider/Siemens → adquisición MayaControl → historian SQLite y HMI</title>
+            <defs>
+              <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M0,0 L10,5 L0,10 z" class="arrow-head"/>
+              </marker>
+            </defs>
+            <!-- layer labels -->
+            <text x="95" y="28" class="lbl-layer" text-anchor="middle"><tspan data-l="es">CAMPO</tspan><tspan data-l="en">FIELD</tspan></text>
+            <text x="290" y="28" class="lbl-layer" text-anchor="middle"><tspan data-l="es">CONTROL</tspan><tspan data-l="en">CONTROL</tspan></text>
+            <rect x="400" y="40" width="385" height="230" rx="10" class="group"/>
+            <text x="592" y="28" class="lbl-layer accent" text-anchor="middle"><tspan data-l="es">SUPERVISIÓN · MAYACONTROL</tspan><tspan data-l="en">SUPERVISION · MAYACONTROL</tspan></text>
+
+            <!-- field -->
+            <rect x="20" y="120" width="150" height="70" rx="8" class="box"/>
+            <text x="95" y="150" class="t" text-anchor="middle"><tspan data-l="es">Sensores y</tspan><tspan data-l="en">Sensors and</tspan></text>
+            <text x="95" y="170" class="t" text-anchor="middle"><tspan data-l="es">actuadores</tspan><tspan data-l="en">actuators</tspan></text>
+
+            <!-- PLCs -->
+            <rect x="215" y="55" width="150" height="50" rx="8" class="box"/>
+            <text x="290" y="85" class="t" text-anchor="middle">PLC Schneider</text>
+            <rect x="215" y="130" width="150" height="50" rx="8" class="box"/>
+            <text x="290" y="160" class="t" text-anchor="middle">PLC Siemens</text>
+            <rect x="215" y="205" width="150" height="50" rx="8" class="box dashed"/>
+            <text x="290" y="235" class="t muted" text-anchor="middle"><tspan data-l="es">Más procesos…</tspan><tspan data-l="en">More processes…</tspan></text>
+
+            <!-- supervision -->
+            <rect x="420" y="105" width="160" height="50" rx="8" class="box box-accent"/>
+            <text x="500" y="135" class="t" text-anchor="middle"><tspan data-l="es">Adquisición</tspan><tspan data-l="en">Acquisition</tspan></text>
+            <rect x="420" y="195" width="160" height="50" rx="8" class="box"/>
+            <text x="500" y="219" class="t" text-anchor="middle">Historian</text>
+            <text x="500" y="236" class="t small muted" text-anchor="middle">SQLite (local)</text>
+            <rect x="615" y="105" width="155" height="50" rx="8" class="box"/>
+            <text x="692" y="129" class="t" text-anchor="middle">HMI</text>
+            <text x="692" y="146" class="t small muted" text-anchor="middle"><tspan data-l="es">tiempo real · tendencias</tspan><tspan data-l="en">real time · trends</tspan></text>
+            <rect x="615" y="195" width="155" height="50" rx="8" class="box"/>
+            <text x="692" y="219" class="t" text-anchor="middle"><tspan data-l="es">Datos de consumo</tspan><tspan data-l="en">Consumption data</tspan></text>
+            <text x="692" y="236" class="t small muted" text-anchor="middle"><tspan data-l="es">mejora de procesos</tspan><tspan data-l="en">process improvement</tspan></text>
+
+            <!-- arrows -->
+            <path d="M170,140 L213,82" class="wire" marker-end="url(#arr)"/>
+            <path d="M170,155 L213,155" class="wire" marker-end="url(#arr)"/>
+            <path d="M170,170 L213,228" class="wire dashed-wire" marker-end="url(#arr)"/>
+            <path d="M365,80 L418,122" class="wire" marker-end="url(#arr)"/>
+            <path d="M365,155 L418,135" class="wire" marker-end="url(#arr)"/>
+            <path d="M365,230 L418,145" class="wire dashed-wire" marker-end="url(#arr)"/>
+            <path d="M500,155 L500,193" class="wire" marker-end="url(#arr)"/>
+            <path d="M580,130 L613,130" class="wire" marker-end="url(#arr)"/>
+            <path d="M580,220 L613,220" class="wire" marker-end="url(#arr)"/>
+            <path d="M692,193 L692,157" class="wire" marker-end="url(#arr)"/>
+          </svg>
+        </div>
+        <p class="diagram-note">
+          <span data-l="es">Los PLC ejecutan el control; MayaControl es la capa de supervisión. Resuelve a escala de planta el mismo problema de integración que un DCS (centralizar procesos y marcas), con las herramientas que la planta ya tenía.</span>
+          <span data-l="en">The PLCs run the control; MayaControl is the supervisory layer. It tackles the same integration problem a DCS solves (centralizing processes and vendors), built with the tools the plant already had.</span>
+        </p>
+      </figure>
+
+      <figure class="panel diagram">
+        <figcaption class="panel-head mono"><span class="led led-warn"></span><span data-l="es">LÍNEA DE 24 TANQUES · DISEÑO DE E/S REMOTA (PROPUESTO)</span><span data-l="en">24-TANK LINE · REMOTE I/O DESIGN (PROPOSED)</span></figcaption>
+        <div class="diagram-scroll">
+          <svg viewBox="0 0 800 300" role="img" aria-labelledby="d2t">
+            <title id="d2t">PLC TM221 central con islas de E/S remota por grupo de tanques</title>
+            <rect x="20" y="110" width="170" height="80" rx="8" class="box box-accent"/>
+            <text x="105" y="140" class="t" text-anchor="middle"><tspan data-l="es">Tablero central</tspan><tspan data-l="en">Main cabinet</tspan></text>
+            <text x="105" y="160" class="t small muted" text-anchor="middle">PLC TM221ME16R</text>
+            <text x="105" y="176" class="t small muted" text-anchor="middle"><tspan data-l="es">+ supervisión</tspan><tspan data-l="en">+ supervision</tspan></text>
+
+            <path d="M190,150 L250,150" class="wire"/>
+            <path d="M250,55 L250,245" class="wire"/>
+            <path d="M250,55 L288,55" class="wire" marker-end="url(#arr)"/>
+            <path d="M250,150 L288,150" class="wire" marker-end="url(#arr)"/>
+            <path d="M250,245 L288,245" class="wire" marker-end="url(#arr)"/>
+            <text x="222" y="104" class="t small accent" text-anchor="middle" transform="rotate(-90 222 104)"><tspan data-l="es">IO-Link / 4–20 mA</tspan><tspan data-l="en">IO-Link / 4–20 mA</tspan></text>
+
+            <g>
+              <rect x="290" y="30" width="170" height="50" rx="8" class="box dashed"/>
+              <text x="375" y="60" class="t" text-anchor="middle"><tspan data-l="es">Isla E/S · grupo A</tspan><tspan data-l="en">I/O island · group A</tspan></text>
+              <rect x="290" y="125" width="170" height="50" rx="8" class="box dashed"/>
+              <text x="375" y="155" class="t" text-anchor="middle"><tspan data-l="es">Isla E/S · grupo B</tspan><tspan data-l="en">I/O island · group B</tspan></text>
+              <rect x="290" y="220" width="170" height="50" rx="8" class="box dashed"/>
+              <text x="375" y="250" class="t" text-anchor="middle"><tspan data-l="es">Isla E/S · grupo C</tspan><tspan data-l="en">I/O island · group C</tspan></text>
+            </g>
+
+            <path d="M460,55 L498,55" class="wire" marker-end="url(#arr)"/>
+            <path d="M460,150 L498,150" class="wire" marker-end="url(#arr)"/>
+            <path d="M460,245 L498,245" class="wire" marker-end="url(#arr)"/>
+
+            <g class="tanks">
+              <g transform="translate(500,30)"><rect width="280" height="50" rx="8" class="box"/></g>
+              <g transform="translate(500,125)"><rect width="280" height="50" rx="8" class="box"/></g>
+              <g transform="translate(500,220)"><rect width="280" height="50" rx="8" class="box"/></g>
+            </g>
+            <text x="640" y="52" class="t" text-anchor="middle"><tspan data-l="es">Tanques del grupo</tspan><tspan data-l="en">Tanks in group</tspan></text>
+            <text x="640" y="69" class="t small muted" text-anchor="middle"><tspan data-l="es">nivel ultrasónico · capacitivo · electroválvula</tspan><tspan data-l="en">ultrasonic level · capacitive · solenoid valve</tspan></text>
+            <text x="640" y="147" class="t" text-anchor="middle"><tspan data-l="es">Tanques del grupo</tspan><tspan data-l="en">Tanks in group</tspan></text>
+            <text x="640" y="164" class="t small muted" text-anchor="middle"><tspan data-l="es">nivel ultrasónico · capacitivo · electroválvula</tspan><tspan data-l="en">ultrasonic level · capacitive · solenoid valve</tspan></text>
+            <text x="640" y="242" class="t" text-anchor="middle"><tspan data-l="es">Tanques del grupo</tspan><tspan data-l="en">Tanks in group</tspan></text>
+            <text x="640" y="259" class="t small muted" text-anchor="middle"><tspan data-l="es">nivel ultrasónico · capacitivo · electroválvula</tspan><tspan data-l="en">ultrasonic level · capacitive · solenoid valve</tspan></text>
+          </svg>
+        </div>
+        <p class="diagram-note">
+          <span data-l="es">Etapa de diseño, no instalado. La agrupación es ilustrativa. Se evalúa IO-Link frente a 4–20 mA para reducir costo de módulos y simplificar la recolección de datos. Validado primero en un tanque piloto.</span>
+          <span data-l="en">Design stage, not installed. Grouping is illustrative. IO-Link vs. 4–20 mA is under evaluation to cut module cost and simplify data collection. Validated first on a single pilot tank.</span>
+        </p>
+      </figure>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experiencia" class="section">
+    <div class="wrap">
+      <h2 class="section-title"><span class="mono num">04</span><span data-l="es">Experiencia</span><span data-l="en">Experience</span></h2>
+      <ol class="timeline">
+        <li>
+          <div class="tl-date mono"><span data-l="es">Sep 2026 – presente</span><span data-l="en">Sep 2026 – present</span></div>
+          <div class="tl-body">
+            <h3>Productos Mayalatex, S.A. <span class="sub">· Retalhuleu, Guatemala</span></h3>
+            <p class="role"><span data-l="es">Ingeniero de Automatización: instrumentación y control de procesos</span><span data-l="en">Automation Engineer: instrumentation and process control</span></p>
+            <ul>
+              <li><span data-l="es">MayaControl: SCADA/HMI multimarca (Schneider + Siemens), historización en SQLite, en producción en 5 máquinas.</span><span data-l="en">MayaControl: multi-vendor SCADA/HMI (Schneider + Siemens), SQLite historian, in production on 5 machines.</span></li>
+              <li><span data-l="es">Migración de línea de 24 tanques de LOGO! + relés a Schneider TM221: piloto en un tanque, escalamiento en diseño.</span><span data-l="en">24-tank line migration from LOGO! + relays to Schneider TM221: single-tank pilot, scale-up in design.</span></li>
+              <li><span data-l="es">Lazo de temperatura de horno: Pt100 → PLC → 4–20 mA → válvula con actuador eléctrico.</span><span data-l="en">Oven temperature loop: Pt100 → PLC → 4–20 mA → valve with electric actuator.</span></li>
+              <li><span data-l="es">Medición de consumo de gas por máquina en una línea de 5 máquinas y verificación de entregas de gas LP.</span><span data-l="en">Per-machine gas metering on a 5-machine line and verification of LP gas deliveries.</span></li>
+              <li><span data-l="es">Puesta en marcha y mantenimiento de una contadora de guantes italiana: cableado y mantenimiento de motores.</span><span data-l="en">Commissioned and serviced an Italian glove-counting machine: wiring and motor maintenance.</span></li>
+              <li><span data-l="es">Propuestas: celda de inspección por visión; llenado automático de 62 tanques de látex con sensores ultrasónicos de bajo costo.</span><span data-l="en">Proposals: vision inspection cell; automatic filling of 62 latex tanks with low-cost ultrasonic sensors.</span></li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="tl-date mono"><span data-l="es">Feb – Jun 2026</span><span data-l="en">Feb – Jun 2026</span></div>
+          <div class="tl-body">
+            <h3>John Deere <span class="sub">· Monterrey, <span data-l="es">México</span><span data-l="en">Mexico</span></span></h3>
+            <p class="role"><span data-l="es">Practicante de Software Embebido · equipo Embedded Gears</span><span data-l="en">Embedded Software Intern · Embedded Gears team</span></p>
+            <ul>
+              <li><span data-l="es">Pantallas de cabina y telemática para maquinaria agrícola: captura de datos operativos en campo y transmisión para análisis remoto.</span><span data-l="en">In-cab displays and telematics for agricultural machinery: capturing operational data in the field and transmitting it for remote analysis.</span></li>
+              <li><span data-l="es">Actualización remota de firmware (RAUC), C embebido bajo MISRA, Linux embebido (Yocto/BitBake), Docker.</span><span data-l="en">Remote firmware updates (RAUC), embedded C under MISRA, embedded Linux (Yocto/BitBake), Docker.</span></li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="tl-date mono"><span data-l="es">Ago 2025 – Ene 2026</span><span data-l="en">Aug 2025 – Jan 2026</span></div>
+          <div class="tl-body">
+            <h3>Joint Robotics Laboratory (JRL) @ CNRS–AIST <span class="sub">· Tsukuba, <span data-l="es">Japón</span><span data-l="en">Japan</span></span></h3>
+            <p class="role"><span data-l="es">Ingeniero de Investigación: sistemas embebidos e integración (C++, Python, Linux)</span><span data-l="en">Research Engineer: embedded systems and integration (C++, Python, Linux)</span></p>
+            <ul>
+              <li><span data-l="es">Plugin en C++ que enlaza el SDK del guante Manus con ROS2 y controladores <code>mc_rtc</code>: comunicación de bajo nivel, procesamiento de señales y streaming en tiempo real hacia los actuadores del humanoide.</span><span data-l="en">C++ plugin linking the Manus glove SDK with ROS2 and <code>mc_rtc</code> controllers: low-level device communication, signal processing and real-time streaming to the humanoid's actuators.</span></li>
+              <li><span data-l="es">Adaptación de DexWild (aprendizaje por imitación) al humanoide RHPS1 y fine-tuning de un modelo preentrenado de Hugging Face.</span><span data-l="en">Adapted DexWild (imitation learning) to the RHPS1 humanoid and fine-tuned a pretrained Hugging Face model.</span></li>
+              <li><span data-l="es">Validación en MuJoCo antes de pruebas físicas; diseño e impresión 3D de soportes de cámara. Seis meses en un equipo multinacional, en inglés.</span><span data-l="en">Validated in MuJoCo before physical tests; designed and 3D-printed camera mounts. Six months on a multinational team, in English.</span></li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="habilidades" class="section">
+    <div class="wrap">
+      <h2 class="section-title"><span class="mono num">05</span><span data-l="es">Habilidades</span><span data-l="en">Skills</span></h2>
+      <div class="skills">
+        <div class="skill">
+          <h3><span data-l="es">Automatización (OT)</span><span data-l="en">Automation (OT)</span></h3>
+          <ul class="chips"><li>Siemens STEP 7 TIA Portal</li><li>Schneider TM221</li><li>Siemens LOGO!</li><li><span data-l="es">Lógica de escalera</span><span data-l="en">Ladder logic</span></li><li><span data-l="es">E/S remota</span><span data-l="en">Remote I/O</span></li><li>Profinet / Profibus</li><li>IO-Link</li></ul>
+        </div>
+        <div class="skill">
+          <h3><span data-l="es">Supervisión y datos</span><span data-l="en">Supervision and data</span></h3>
+          <ul class="chips"><li><span data-l="es">SCADA/HMI multimarca</span><span data-l="en">Multi-vendor SCADA/HMI</span></li><li><span data-l="es">Historización y tendencias</span><span data-l="en">Historian and trends</span></li><li>SQL (SQLite)</li></ul>
+        </div>
+        <div class="skill">
+          <h3><span data-l="es">Instrumentación</span><span data-l="en">Instrumentation</span></h3>
+          <ul class="chips"><li><span data-l="es">Nivel: ultrasónico, capacitivo, fotoeléctrico</span><span data-l="en">Level: ultrasonic, capacitive, photoelectric</span></li><li><span data-l="es">Temperatura (Pt100)</span><span data-l="en">Temperature (Pt100)</span></li><li><span data-l="es">Flujo</span><span data-l="en">Flow</span></li><li>4–20 mA · 0–10 V</li><li><span data-l="es">Electroválvulas</span><span data-l="en">Solenoid valves</span></li><li><span data-l="es">Válvulas con actuador eléctrico</span><span data-l="en">Electrically actuated valves</span></li></ul>
+        </div>
+        <div class="skill">
+          <h3><span data-l="es">IA y visión</span><span data-l="en">AI and vision</span></h3>
+          <ul class="chips"><li><span data-l="es">Visión por computadora</span><span data-l="en">Computer vision</span></li><li><span data-l="es">Fine-tuning de modelos preentrenados</span><span data-l="en">Fine-tuning pretrained models</span></li><li><span data-l="es">Aprendizaje por imitación</span><span data-l="en">Imitation learning</span></li><li><span data-l="es">Despliegue en edge (Jetson Nano)</span><span data-l="en">Edge deployment (Jetson Nano)</span></li></ul>
+        </div>
+        <div class="skill">
+          <h3><span data-l="es">Embebidos y software</span><span data-l="en">Embedded and software</span></h3>
+          <ul class="chips"><li>C</li><li>C++</li><li>Python</li><li>Linux</li><li>Git</li><li>Docker</li><li>ROS2</li><li>UART · I2C · SPI · CAN · 1-Wire</li><li>FreeRTOS</li><li>STM32</li><li>FPGA / Verilog</li><li><span data-l="es">Osciloscopio · analizador lógico</span><span data-l="en">Oscilloscope · logic analyzer</span></li><li>SolidWorks</li><li><span data-l="es">Impresión 3D</span><span data-l="en">3D printing</span></li><li>LTspice</li></ul>
+        </div>
+        <div class="skill">
+          <h3><span data-l="es">Idiomas</span><span data-l="en">Languages</span></h3>
+          <ul class="chips"><li><span data-l="es">Español (nativo)</span><span data-l="en">Spanish (native)</span></li><li><span data-l="es">Inglés B2 (TOEFL) · 6 meses trabajando en inglés en Japón</span><span data-l="en">English B2 (TOEFL) · 6 months working in English in Japan</span></li></ul>
+        </div>
+      </div>
+
+      <aside class="panel note">
+        <div class="panel-head mono"><span class="led led-warn"></span><span data-l="es">NOTA TÉCNICA · PLC + SCADA VS. DCS</span><span data-l="en">TECH NOTE · PLC + SCADA VS. DCS</span></div>
+        <div class="note-body">
+          <p data-l="es">Un <strong>DCS</strong> es una plataforma única de control para procesos continuos a escala de planta: controladores distribuidos por área, red y base de datos compartidas, con HMI, historian e ingeniería integrados. Un <strong>PLC</strong> resuelve lógica discreta/secuencial de una máquina o línea, con SCADA añadido por separado. La diferencia principal es la escala y la integración.</p>
+          <p data-l="en">A <strong>DCS</strong> is a single plant-wide control platform for continuous processes: controllers distributed by area, a shared network and database, with HMI, historian and engineering tools built in. A <strong>PLC</strong> handles discrete/sequential logic for a machine or line, with SCADA added separately. The main difference is scale and integration.</p>
+          <p data-l="es">Mi experiencia es en PLC + SCADA/HMI y arquitectura de E/S distribuida. La migración LOGO! → TM221 es el mismo problema que una migración de DCS en un ingenio, a menor escala: cambiar el sistema de control sin detener producción, piloto primero y luego escalar. Siguiente paso natural: Siemens PCS 7 / PCS neo.</p>
+          <p data-l="en">My experience is in PLC + SCADA/HMI and distributed I/O architecture. The LOGO! → TM221 migration is the same problem as a DCS migration at a sugar mill, at a smaller scale: change the control system without stopping production, pilot first, then scale. Natural next step: Siemens PCS 7 / PCS neo.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="formacion" class="section">
+    <div class="wrap">
+      <h2 class="section-title"><span class="mono num">06</span><span data-l="es">Formación y certificaciones</span><span data-l="en">Education and certifications</span></h2>
+      <div class="edu">
+        <div class="panel edu-item">
+          <div class="tl-date mono"><span data-l="es">Ago 2022 – Jun 2026</span><span data-l="en">Aug 2022 – Jun 2026</span></div>
+          <h3>Tecnológico de Monterrey <span class="sub">· Campus Monterrey</span></h3>
+          <p><span data-l="es">Ing. en Robótica y Sistemas Digitales · GPA 3.6/4.0</span><span data-l="en">B.Sc. Robotics and Digital Systems Engineering · GPA 3.6/4.0</span></p>
+          <p class="muted"><span data-l="es">Título apostillado; certificado de estudios validado en Guatemala.</span><span data-l="en">Degree apostilled; transcript validated in Guatemala.</span></p>
+        </div>
+        <div class="panel edu-item">
+          <div class="tl-date mono"><span data-l="es">Ago 2026</span><span data-l="en">Aug 2026</span></div>
+          <h3><span data-l="es">Siemens PLC Básico · STEP 7 TIA Portal (20 h)</span><span data-l="en">Siemens Basic PLC · STEP 7 TIA Portal (20 h)</span></h3>
+          <p>Academia 4.0 / Cuatro Punto Cero Engineering, Guatemala</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contacto" class="section contact">
+    <div class="wrap">
+      <h2 class="section-title"><span class="mono num">07</span><span data-l="es">Contacto</span><span data-l="en">Contact</span></h2>
+      <p class="section-lead">
+        <span data-l="es">Disponible para residir en Siquinalá, Escuintla. Respondo por correo o WhatsApp.</span>
+        <span data-l="en">Available to relocate to Siquinalá, Escuintla. Reach me by email or WhatsApp.</span>
+      </p>
+      <ul class="contact-list">
+        <li><span class="mono k">EMAIL</span><a href="mailto:hugodanielco@gmail.com">hugodanielco@gmail.com</a></li>
+        <li><span class="mono k">WHATSAPP</span><a href="https://wa.me/50257112436" target="_blank" rel="noopener">+502 5711 2436</a></li>
+        <li><span class="mono k">LINKEDIN</span><a href="https://www.linkedin.com/in/hugo734" target="_blank" rel="noopener">linkedin.com/in/hugo734</a></li>
+        <li><span class="mono k">GITHUB</span><a href="https://github.com/hugo734" target="_blank" rel="noopener">github.com/hugo734</a></li>
+        <li><span class="mono k"><span data-l="es">UBICACIÓN</span><span data-l="en">LOCATION</span></span><span>Retalhuleu, Guatemala</span></li>
+      </ul>
+      <div class="cta">
+        <a class="btn btn-primary" href="cv/Hugo-Castillo-CV.pdf" download><span data-l="es">Descargar CV (PDF)</span><span data-l="en">Download CV (PDF)</span></a>
+        <a class="btn" href="mailto:hugodanielco@gmail.com"><span data-l="es">Escribirme</span><span data-l="en">Email me</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap mono">© <span id="year">2026</span> Hugo Daniel Castillo Ovando</div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
