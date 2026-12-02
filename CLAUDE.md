@@ -22,7 +22,8 @@ unless Hugo decides otherwise.
 
 | File | Purpose |
 |---|---|
-| `index.html` | All content, every section, both languages |
+| `index.html` | Home: who Hugo is, projects (professional + academic), experience, skills, contact |
+| `mayacontrol.html` | MayaControl deep dive: system layers, narrated video + chapters, method and remote I/O diagram |
 | `styles.css` | Design tokens in `:root`, then layout per section |
 | `main.js` | Language toggle, mobile menu, footer year, system-layer tabs, video chapter player, scroll progress, reveal-on-scroll, active nav link, count-up stats, card spotlight, hero trend canvas |
 | `media/` | Real MayaControl screen recordings (authorized by the company) used by `#video`; `00-*` is the narrated tour with `.es.vtt`/`.en.vtt` subtitles |
@@ -30,13 +31,16 @@ unless Hugo decides otherwise.
 | `cv/Hugo-Castillo-CV.pdf` | Downloadable CV (the buttons link here; replace the file to update it) |
 | `.nojekyll` | Stops GitHub Pages from running Jekyll. Don't delete it |
 
-Sections in `index.html`, in order: hero, `#sistema` (stats + interactive layers + team + roadmap),
-`#video` (chapter player over `media/*.mp4`), `#metodo` (design → operation steps + remote I/O diagram),
-`#perfil`, `#proyectos` (other projects), `#experiencia`, `#habilidades`,
-`#formacion`, `#contacto`. Each `<h2>` has a mono number (`01`–`09`), so renumber when adding or removing a section.
+Sections in `index.html`, in order: hero, `#sobre-mi` (bio, interests, education), `#proyectos`
+(PROFESIONALES cards, then ACADÉMICOS cards; each card can hold a `<video class="card-media">` and
+`.card-links` buttons to GitHub), `#experiencia`, `#habilidades`, `#contacto` (`01`–`05`).
+`mayacontrol.html` has `#sistema`, `#video`, `#metodo` (`01`–`03`). Each `<h2>` has a mono number, so
+renumber when adding or removing a section. Each page sets its tab title with `data-title-es/en` on `<html>`.
 The interactive demo and the PLC vs. DCS tech note were removed on purpose (2026-12-01).
 
-The site is aimed at hiring teams for plant automation roles: the Mayalatex control system comes first.
+Since 2026-12-02 the home page presents Hugo's whole profile (robotics, embedded, vision, automation),
+not only MayaControl: Hugo wants it to work for roles beyond plant automation. MayaControl stays the
+featured professional project, with its own page. Project videos are added as Hugo sends them.
 Keep it **general**: don't name a specific target employer, and don't use industry-specific wording
 (e.g. "zafra", "ingenio"). The site should sell Hugo to any plant: beverage packaging, sugar mills,
 chemical, manufacturing.
@@ -76,7 +80,7 @@ marker `#arr`). They must stay **generic**: no real plant drawings, data or scre
 
 1. Never claim DCS experience. Use "PLC + SCADA/HMI" and "arquitectura de E/S distribuida".
 2. MayaControl is **SCADA/HMI** (the supervisory layer); the PLCs do the control.
-3. Proposals and ideas (vision inspection cell, 62-tank auto-fill) are labelled *Propuesta*.
+3. Proposals and ideas (62-tank auto-fill) are labelled *Propuesta*. The vision inspection cell is *En diseño* (`tag-pilot`) since 2026-12-02.
 4. IO-Link / remote I/O for the 24-tank line is **design stage**, not installed.
 5. HMI setpoint writes are shown as *en desarrollo* until Hugo confirms they are live.
 6. No confidential plant data beyond what's approved. The company approved publishing the MayaControl

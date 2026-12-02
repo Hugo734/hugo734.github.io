@@ -9,7 +9,7 @@
   function setLang(l) {
     root.lang = l;
     root.dataset.lang = l;
-    document.title = titles[l];
+    document.title = root.getAttribute('data-title-' + l) || titles[l];
     try { localStorage.setItem('lang', l); } catch (e) {}
     document.dispatchEvent(new CustomEvent('langchange', { detail: l }));
   }
@@ -78,8 +78,22 @@
         t.mode = t.language === root.dataset.lang ? 'showing' : 'disabled';
       });
     };
-    document.addEventListener('langchange', showSubs);
+    // A data-src with "{lang}" has one narrated file per language
+    var current = null;
+    var srcFor = function (b) { return b.getAttribute('data-src').replace('{lang}', root.dataset.lang); };
+    document.addEventListener('langchange', function () {
+      showSubs();
+      if (!current || current.getAttribute('data-src').indexOf('{lang}') < 0) return;
+      var t = video.currentTime, playing = !video.paused;
+      video.src = srcFor(current);
+      video.addEventListener('loadedmetadata', function once() {
+        video.removeEventListener('loadedmetadata', once);
+        video.currentTime = t;
+        if (playing) { var p = video.play(); if (p && p.catch) p.catch(function () {}); }
+      });
+    });
     var playChapter = function (b, autoplay) {
+      current = b;
       chapters.forEach(function (c) { c.classList.toggle('on', c === b); c.setAttribute('aria-current', c === b); });
       voice = b.hasAttribute('data-voice');
       video.muted = !voice;
@@ -92,7 +106,7 @@
           video.appendChild(t);
         });
       }
-      video.src = b.getAttribute('data-src');
+      video.src = srcFor(b);
       showSubs();
       video.playbackRate = speed();
       if (autoplay) { var p = video.play(); if (p && p.catch) p.catch(function () {}); }

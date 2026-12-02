@@ -228,6 +228,31 @@ h1 { font-size: clamp(2.4rem, 5.5vw, 3.8rem); line-height: 1.05; margin: 0 0 20p
 }
 .card:hover, .skill:hover { border-color: color-mix(in srgb, var(--accent) 35%, var(--line)); }
 
+.cards-3 { grid-template-columns: repeat(3, 1fr); }
+.card-wide { grid-column: 1 / -1; }
+.card-feature { display: grid; grid-template-columns: 1.25fr 1fr; gap: 24px; padding: 0; overflow: hidden; }
+.card-feature .card-body { display: flex; flex-direction: column; gap: 12px; padding: 22px 22px 22px 0; }
+.card-media { width: 100%; height: 100%; min-height: 240px; object-fit: cover; background: #e9edf2; display: block; }
+.card-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.btn-sm { padding: 6px 12px; font-size: .82rem; }
+.card .chips { margin-top: 0; }
+.card-links:last-child, .card > .chips:last-child { margin-top: auto; }
+
+/* ---------- about ---------- */
+.sub-title { font-size: .8rem; letter-spacing: .08em; color: var(--muted); font-weight: 600; margin: 44px 0 16px; }
+.interests { padding: 0; overflow: hidden; }
+.interest-list { list-style: none; margin: 0; padding: 6px 18px 14px; display: grid; }
+.interest-list li { display: grid; gap: 2px; padding: 10px 0; border-bottom: 1px dashed var(--line); color: var(--muted); font-size: .9rem; }
+.interest-list li:last-child { border-bottom: 0; }
+.interest-list strong { color: var(--text); font-size: .98rem; }
+
+/* ---------- project subpage ---------- */
+.page-head { padding: 56px 0 40px; border-bottom: 1px solid var(--line); background: var(--panel); }
+.page-head h1 { margin: 16px 0 12px; }
+.page-head .tagline { max-width: 60ch; margin: 0; }
+.page-tags { justify-content: flex-start; margin-top: 20px; }
+.page-end { border-bottom: 0; }
+
 /* ---------- diagrams ---------- */
 .diagram { margin: 0 0 24px; overflow: hidden; }
 .diagram-scroll { overflow-x: auto; padding: 16px; }
@@ -297,6 +322,10 @@ h1 { font-size: clamp(2.4rem, 5.5vw, 3.8rem); line-height: 1.05; margin: 0 0 20p
   .layers, .team-road, .tour { grid-template-columns: minmax(0,1fr); }
   .tour-chapters { border-left: 0; border-top: 1px solid var(--line); }
   .steps { grid-template-columns: repeat(2, 1fr); }
+  .cards-3 { grid-template-columns: repeat(2, 1fr); }
+  .card-feature { grid-template-columns: minmax(0,1fr); gap: 0; }
+  .card-feature .card-body { padding: 22px; }
+  .card-media { min-height: 0; aspect-ratio: 16 / 9; }
 }
 @media (max-width: 760px) {
   .menu-btn { display: block; }
@@ -308,7 +337,7 @@ h1 { font-size: clamp(2.4rem, 5.5vw, 3.8rem); line-height: 1.05; margin: 0 0 20p
   .nav-links.open { display: flex; }
   .nav-links a { display: block; padding: 10px 0; }
   .nav-links a.active { box-shadow: none; color: var(--accent); }
-  .cards, .edu, .skills { grid-template-columns: minmax(0,1fr); }
+  .cards, .cards-3, .edu, .skills { grid-template-columns: minmax(0,1fr); }
   .contact-list li { grid-template-columns: 1fr; gap: 2px; }
   .hero { padding: 56px 0 48px; }
   .section { padding: 56px 0; }
