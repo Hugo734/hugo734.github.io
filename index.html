@@ -147,7 +147,7 @@
 
       <h3 class="sub-title mono"><span data-l="es">PROFESIONALES</span><span data-l="en">PROFESSIONAL</span></h3>
       <div class="cards">
-        <article class="card card-wide card-feature">
+        <article class="card card-wide card-feature" id="mayacontrol">
           <video class="card-media" controls playsinline preload="none" poster="media/mayacontrol-poster.jpg" src="media/00-mayacontrol-2-4.mp4" aria-label="Recorrido narrado de MayaControl"></video>
           <div class="card-body">
             <div class="card-top">
@@ -163,7 +163,20 @@
           </div>
         </article>
 
-        <article class="card">
+        <article class="card card-wide card-feature" id="conteo-vision">
+          <video class="card-media" controls playsinline muted preload="metadata" src="media/ConteoGlobos.mp4#t=0.5" aria-label="Conteo de globos por visión por computadora"></video>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="tag tag-ok mono"><span data-l="es">En producción</span><span data-l="en">In production</span></span>
+              <span class="where mono">Productos Mayalatex · 2026</span>
+            </div>
+            <h3><span data-l="es">Conteo de globos por visión por computadora</span><span data-l="en">Computer-vision balloon counting</span></h3>
+            <p><span data-l="es">Programa en Python y OpenCV que cuenta los globos de cada bastidor al salir de la línea y los clasifica por color, para llevar el control de globos producidos por día y por máquina. Con esos datos el área de finanzas calcula los KPIs de cada máquina.</span><span data-l="en">A Python and OpenCV program that counts the balloons on each rack as it leaves the line and sorts them by color, to track balloons produced per day and per machine. Finance uses that data to calculate each machine's KPIs.</span></p>
+            <ul class="chips"><li>Python</li><li>OpenCV</li><li><span data-l="es">Visión por computadora</span><span data-l="en">Computer vision</span></li><li><span data-l="es">Datos de producción</span><span data-l="en">Production data</span></li><li>KPIs</li></ul>
+          </div>
+        </article>
+
+        <article class="card" id="tinas-plc">
           <div class="card-top">
             <span class="tag tag-pilot mono"><span data-l="es">Piloto en producción</span><span data-l="en">Pilot in production</span></span>
             <span class="where mono">Productos Mayalatex · 2026</span>
@@ -176,17 +189,7 @@
           </div>
         </article>
 
-        <article class="card">
-          <div class="card-top">
-            <span class="tag tag-pilot mono"><span data-l="es">En diseño</span><span data-l="en">In design</span></span>
-            <span class="where mono">Productos Mayalatex</span>
-          </div>
-          <h3><span data-l="es">Celda de inspección por visión</span><span data-l="en">Vision inspection cell</span></h3>
-          <p><span data-l="es">Visión por computadora + brazo robótico para detectar globos dañados (rotos, manchados, color incorrecto) y retirarlos antes de empacar. Hoy esa revisión es manual y puede fallar.</span><span data-l="en">Computer vision + a robotic arm to detect damaged balloons (torn, stained, wrong color) and remove them before packing. Today that check is manual and can miss defects.</span></p>
-          <ul class="chips"><li><span data-l="es">Visión</span><span data-l="en">Vision</span></li><li><span data-l="es">IA</span><span data-l="en">AI</span></li><li><span data-l="es">Robótica</span><span data-l="en">Robotics</span></li></ul>
-        </article>
-
-        <article class="card">
+        <article class="card" id="humanoide-jrl">
           <div class="card-top">
             <span class="tag tag-res mono"><span data-l="es">Investigación</span><span data-l="en">Research</span></span>
             <span class="where mono">JRL CNRS–AIST · 2025–26</span>
@@ -199,7 +202,7 @@
           </div>
         </article>
 
-        <article class="card">
+        <article class="card card-wide" id="john-deere">
           <div class="card-top">
             <span class="tag mono"><span data-l="es">Prácticas</span><span data-l="en">Internship</span></span>
             <span class="where mono">John Deere · 2026</span>
@@ -212,7 +215,7 @@
 
       <h3 class="sub-title mono"><span data-l="es">ACADÉMICOS · TEC DE MONTERREY</span><span data-l="en">ACADEMIC · TEC DE MONTERREY</span></h3>
       <div class="cards cards-3">
-        <article class="card">
+        <article class="card" id="montacargas">
           <div class="card-top">
             <span class="tag tag-acad mono"><span data-l="es">Académico</span><span data-l="en">Academic</span></span>
             <span class="where mono"><span data-l="es">Mar – Jun 2026</span><span data-l="en">Mar – Jun 2026</span></span>
@@ -226,7 +229,7 @@
           </div>
         </article>
 
-        <article class="card">
+        <article class="card" id="tractor">
           <div class="card-top">
             <span class="tag tag-acad mono"><span data-l="es">Académico · John Deere</span><span data-l="en">Academic · John Deere</span></span>
             <span class="where mono"><span data-l="es">Ago – Dic 2024</span><span data-l="en">Aug – Dec 2024</span></span>
@@ -236,7 +239,7 @@
           <ul class="chips"><li>FreeRTOS</li><li>STM32</li><li>CAN</li><li>IMU</li></ul>
         </article>
 
-        <article class="card">
+        <article class="card" id="robot-omni">
           <div class="card-top">
             <span class="tag tag-acad mono"><span data-l="es">Académico</span><span data-l="en">Academic</span></span>
             <span class="where mono"><span data-l="es">Jun 2025</span><span data-l="en">Jun 2025</span></span>
@@ -249,7 +252,7 @@
           </div>
         </article>
 
-        <article class="card">
+        <article class="card" id="mcl">
           <div class="card-top">
             <span class="tag tag-acad mono"><span data-l="es">Académico</span><span data-l="en">Academic</span></span>
             <span class="where mono"><span data-l="es">May 2026</span><span data-l="en">May 2026</span></span>
@@ -262,7 +265,7 @@
           </div>
         </article>
 
-        <article class="card">
+        <article class="card" id="vision-panorama">
           <div class="card-top">
             <span class="tag tag-acad mono"><span data-l="es">Académico</span><span data-l="en">Academic</span></span>
             <span class="where mono"><span data-l="es">Abr 2026</span><span data-l="en">Apr 2026</span></span>
@@ -276,7 +279,7 @@
           </div>
         </article>
 
-        <article class="card">
+        <article class="card" id="voz">
           <div class="card-top">
             <span class="tag tag-acad mono"><span data-l="es">Académico</span><span data-l="en">Academic</span></span>
             <span class="where mono"><span data-l="es">Abr 2026</span><span data-l="en">Apr 2026</span></span>
@@ -309,7 +312,7 @@
               <li><span data-l="es">Migración de la línea de 24 tinas de LOGO! + relés a Schneider TM221: monitoreo primero, control de las primeras tinas con capacitivos a prueba de fallas, escalamiento en diseño.</span><span data-l="en">24-tank line migration from LOGO! + relays to a Schneider TM221: monitoring first, control of the first tanks with fail-safe capacitive sensors, scale-up in design.</span></li>
               <li><span data-l="es">Instrumentación del quemador de gas (Pt100, posición de válvula, humedad) para diseñar el control PID de temperatura con datos reales.</span><span data-l="en">Gas burner instrumentation (Pt100, valve position, humidity) to design the temperature PID with real data.</span></li>
               <li><span data-l="es">Puesta en marcha y mantenimiento de una contadora de guantes italiana: cableado y mantenimiento de motores.</span><span data-l="en">Commissioned and serviced an Italian glove-counting machine: wiring and motor maintenance.</span></li>
-              <li><span data-l="es">En diseño: celda de inspección por visión. Propuesta: llenado automático de 62 tinas de látex con sensores ultrasónicos de bajo costo.</span><span data-l="en">In design: vision inspection cell. Proposal: automatic filling of 62 latex tanks with low-cost ultrasonic sensors.</span></li>
+              <li><span data-l="es">En producción: conteo de globos por visión por computadora, por día y por máquina, para los KPIs de finanzas. Propuesta: llenado automático de 62 tinas de látex con sensores ultrasónicos de bajo costo.</span><span data-l="en">In production: computer-vision balloon counting per day and per machine, feeding finance KPIs. Proposal: automatic filling of 62 latex tanks with low-cost ultrasonic sensors.</span></li>
             </ul>
           </div>
         </li>
