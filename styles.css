@@ -230,6 +230,7 @@ h1 { font-size: clamp(2.4rem, 5.5vw, 3.8rem); line-height: 1.05; margin: 0 0 20p
 
 .cards-3 { grid-template-columns: repeat(3, 1fr); }
 .card-wide { grid-column: 1 / -1; }
+.card[id] { scroll-margin-top: 88px; }
 .card-feature { display: grid; grid-template-columns: 1.25fr 1fr; gap: 24px; padding: 0; overflow: hidden; }
 .card-feature .card-body { display: flex; flex-direction: column; gap: 12px; padding: 22px 22px 22px 0; }
 .card-media { width: 100%; height: 100%; min-height: 240px; object-fit: cover; background: #e9edf2; display: block; }
